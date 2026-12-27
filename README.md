@@ -52,3 +52,6 @@ await accept(store, token, Date.now()); // 'BOOKED'
 A reduced demonstration of the arbitration idea in a MyWebgenix product; ranking, messages and workflows are not included. Developed with AI assistance (Claude Code). Requirements, review and testing were directed by Dimitris Panagos. No third-party code is included. All data is invented.
 
 All rights reserved. See [LICENSE](LICENSE).
+
+## Contact
+Questions about this sample, or a similar small task: mywebgenix@gmail.com
